@@ -1,0 +1,6 @@
+{
+  "name": "Aegis Relief",
+  "description": "Polyglot autonomous disaster relief coordination and supply chain optimization architecture blueprint, schemas, code skeletons, and interactive mission control simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
